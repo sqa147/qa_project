@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopling</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="nav-mount"></div>
+  <main class="container">
+    <h1>Shop</h1>
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search products..." />
+      <select id="category"><option value="">All categories</option></select>
+    </div>
+    <div id="grid" class="product-grid"></div>
+    <div id="empty" class="empty" style="display:none">No products match your search.</div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/shop.js"></script>
+</body>
+</html>

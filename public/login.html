@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login · Shopling</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="nav-mount"></div>
+  <main class="container">
+    <div class="auth-box card">
+      <h2>Log in</h2>
+      <form id="login-form">
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" type="email" required />
+        </div>
+        <div class="form-row">
+          <label for="password">Password</label>
+          <input id="password" type="password" required />
+        </div>
+        <button class="btn" type="submit" style="width:100%">Log in</button>
+        <div id="feedback"></div>
+      </form>
+      <p class="muted" style="margin-top:18px">
+        Don't have an account? <a href="/register.html">Register</a>
+      </p>
+      <p class="muted" style="margin-top:6px;font-size:12px">
+        Demo admin: <code>admin@shop.local</code> / <code>admin123</code>
+      </p>
+    </div>
+  </main>
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>
